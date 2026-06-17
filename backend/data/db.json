@@ -1,0 +1,33 @@
+{
+  "profile": {
+    "name": "GloWe Member",
+    "email": "member@glowe.community",
+    "type": "Volunteer / Professional",
+    "focus": "Community collaboration",
+    "about": "Using the GloWe space to connect knowledge, skills, projects, and practical opportunities for social impact.",
+    "needs": "Looking for relevant collaborations, volunteers, knowledge sharing, and clear next steps.",
+    "location": "Remote / Israel",
+    "languages": [
+      "English",
+      "Hebrew"
+    ],
+    "availability": "Flexible",
+    "skills": [
+      "Community building",
+      "Project coordination",
+      "Knowledge sharing"
+    ],
+    "avatarUrl": ""
+  },
+  "projects": [
+    {
+      "id": "demo-project-1",
+      "title": "Community Resource Map",
+      "status": "Draft",
+      "description": "A practical map of local organizations, volunteers, and available support channels."
+    }
+  ],
+  "opportunities": [],
+  "posts": [],
+  "applications": []
+}
